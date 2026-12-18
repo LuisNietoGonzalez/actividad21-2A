@@ -8,12 +8,12 @@
   </title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta charset="utf-8">
-  <link rel="stylesheet" href="/assets/css/main.css">
-  <link rel="stylesheet" href="/assets/css/syntax.css">
+  <link rel="stylesheet" href="/actividad21-2A/assets/css/main.css">
+  <link rel="stylesheet" href="/actividad21-2A/assets/css/syntax.css">
   <!-- Use Atom -->
   <link type="application/atom+xml" rel="alternate" href="https://luisnietogonzalez.github.io/actividad21-2A/feed.xml" title="Lagrange" />
   <!-- Use RSS-2.0 -->
-  <!--<link href="/rss-feed.xml" type="application/rss+xml" rel="alternate" title="Lagrange | a minimalist Jekyll theme"/>
+  <!--<link href="/actividad21-2A/rss-feed.xml" type="application/rss+xml" rel="alternate" title="Lagrange | a minimalist Jekyll theme"/>
   //-->
   <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=PT+Serif:400,400italic,700%7CPT+Sans:400">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source+Code+Pro">
@@ -62,16 +62,16 @@
     <div class="container">
       <header class="header">
   <h3 class="header-title">
-    <a href="/">Lagrange</a>
+    <a href="/actividad21-2A/">Lagrange</a>
     <small class="header-subtitle">a minimalist Jekyll theme</small>
     <div class="menu">
   <nav class="menu-content">
     
-      <a href="/about.html">About</a>
+      <a href="/actividad21-2A/about.html">About</a>
     
-      <a href="/writing.html">Writing</a>
+      <a href="/actividad21-2A/writing.html">Writing</a>
     
-      <a href="/contact.html">Contact</a>
+      <a href="/actividad21-2A/contact.html">Contact</a>
     
   </nav>
   <nav class="social-icons">
@@ -111,23 +111,22 @@
         
   <div class="posts-container">
     <h1>
-      <a href="/welcome-to-lagrange">Welcome to Lagrange!</a>
+      <a href="/actividad21-2A/mi-primer-contenedor-docker">Mi primer contenedor Docker</a>
     </h1>
     
-      <div class="thumbnail-container">
-        <a href="/welcome-to-lagrange"><img src="/assets/img/mountains.jpg"></a>
-      </div>
-    
     <p>
-      Lagrange is a minimalist Jekyll theme. The purpose of this theme is to provide a simple, clean, content-focused blogging platform for your personal site or blog. Below you can find everything you need to get started.
+      Levantamos un servidor Nginx dentro de un contenedor en un solo comando.
+Arrancar el contenedor
+docker run -d --name web -p 8080:80 nginx
+curl -I http://localhost:8080
 
-Getting Started
-
-Getting Started: getting started with installing Lagrange, whether you are completely new to using Jekyll, or si... <a href="/welcome-to-lagrange">Read more</a>
-      <span class="post-date"><i class="fa fa-calendar" aria-hidden="true"></i> 01 Jan 2016 - <i class="fa fa-clock-o" aria-hidden="true"></i> 
+Cómo funciona
+(insertar imágen docker-arquitectura.png).
+ <a href="/actividad21-2A/mi-primer-contenedor-docker">Read more</a>
+      <span class="post-date"><i class="fa fa-calendar" aria-hidden="true"></i> 15 Oct 2026 - <i class="fa fa-clock-o" aria-hidden="true"></i> 
   
   
-    1 minute read
+    less than 1 minute read
   
 
 
@@ -137,21 +136,43 @@ Getting Started: getting started with installing Lagrange, whether you are compl
 
   <div class="posts-container">
     <h1>
-      <a href="/getting-started">Getting Started</a>
+      <a href="/actividad21-2A/apache-frente-a-nginx">Apache frente a Nginx</a>
     </h1>
     
-      <div class="thumbnail-container">
-        <a href="/getting-started"><img src="/assets/img/forest.jpg"></a>
-      </div>
-    
     <p>
-      Lagrange
+      Comparamos los dos servidores web más usados en Linux.
 
-Lagrange is a minimalist Jekyll theme for running a personal blog or site for free through Github Pages, or on your own server. Everything that you will ever need to know about this Jekyll theme is included in the README below, which you can also find in the demo site. For a guide on how to deploy a Jekyll site using GitHub Pages, plea... <a href="/getting-started">Read more</a>
-      <span class="post-date"><i class="fa fa-calendar" aria-hidden="true"></i> 10 Oct 2015 - <i class="fa fa-clock-o" aria-hidden="true"></i> 
+
+  
+    
+      Característica
+      Apache
+      Nginx
+    
   
   
-    11 minute read
+    
+      Modelo
+      Procesos / hilos (MPM)
+      Eventos, asíncrono
+    
+    
+      Configuración
+      .htaccess por carpeta
+      Centralizada
+    
+    
+      Contenido estático
+      Bueno
+      Muy eficiente
+    
+  
+
+... <a href="/actividad21-2A/apache-frente-a-nginx">Read more</a>
+      <span class="post-date"><i class="fa fa-calendar" aria-hidden="true"></i> 08 Oct 2026 - <i class="fa fa-clock-o" aria-hidden="true"></i> 
+  
+  
+    less than 1 minute read
   
 
 
@@ -161,68 +182,24 @@ Lagrange is a minimalist Jekyll theme for running a personal blog or site for fr
 
   <div class="posts-container">
     <h1>
-      <a href="/text-formatting-examples">Text Formatting Examples</a>
+      <a href="/actividad21-2A/instalar-apache-en-ubuntu">Instalar Apache en Ubuntu Server</a>
     </h1>
     
-      <div class="thumbnail-container">
-        <a href="/text-formatting-examples"><img src="/assets/img/cards.jpg"></a>
-      </div>
-    
     <p>
-      Markdown Support
+      En esta práctica instalamos el servidor web Apache y comprobamos que responde en el puerto 
+80.
+Instalación
+sudo apt update
+sudo apt install apache2
+sudo systemctl enable --now apache2
 
-As always, Jekyll offers support for GitHub Flavored Markdown, which allows you to format your posts using the Markdown syntax. Examples of these text formatting features can be seen below. You can find this post in the _posts directory.
+Comprobación
+systemctl status apache2
+curl -I http://localhost
 
-Basic Formatting
-
-With Markdown, it is possible to emphasize words by making them italiciz... <a href="/text-formatting-examples">Read more</a>
-      <span class="post-date"><i class="fa fa-calendar" aria-hidden="true"></i> 01 Jan 2014 - <i class="fa fa-clock-o" aria-hidden="true"></i> 
-  
-  
-    5 minute read
-  
-
-
-</span>
-    </p>
-  </div>
-
-  <div class="posts-container">
-    <h1>
-      <a href="/learning-resources">Learning Resources</a>
-    </h1>
-    
-      <div class="thumbnail-container">
-        <a href="/learning-resources"><img src="/assets/img/spools.jpg"></a>
-      </div>
-    
-    <p>
-      The beauty of computer programming is that you do not need to formally go to school to learn how to program. You can learn almost everything that you would need to know online, and for free. The following resources are some that I have used personally, that I highly recommend, for anyone looking to learn more about computer programming.
-
-Free Co... <a href="/learning-resources">Read more</a>
-      <span class="post-date"><i class="fa fa-calendar" aria-hidden="true"></i> 10 Oct 2013 - <i class="fa fa-clock-o" aria-hidden="true"></i> 
-  
-  
-    1 minute read
-  
-
-
-</span>
-    </p>
-  </div>
-
-  <div class="posts-container">
-    <h1>
-      <a href="/about-the-author">About the Author</a>
-    </h1>
-    
-      <div class="thumbnail-container">
-        <a href="/about-the-author"><img src="/assets/img/cutting.jpg"></a>
-      </div>
-    
-    <p>
-      Hi there! I’m Paul. I’m a physics major turned programmer. Ever since I first learned how to program while taking a scientific computing for physics course, I have pursued programming as a passion, and as a career. Check out my personal website for more information on my other projects (including more Jekyll themes!), as well as some of my writi... <a href="/about-the-author">Read more</a>
-      <span class="post-date"><i class="fa fa-calendar" aria-hidden="true"></i> 04 Apr 2013 - <i class="fa fa-clock-o" aria-hidden="true"></i> 
+Si todo va bien, el navegador mostrará la página It works!
+(insertar imágenes apache-it-works.png... <a href="/actividad21-2A/instalar-apache-en-ubuntu">Read more</a>
+      <span class="post-date"><i class="fa fa-calendar" aria-hidden="true"></i> 01 Oct 2026 - <i class="fa fa-clock-o" aria-hidden="true"></i> 
   
   
     less than 1 minute read
@@ -271,7 +248,7 @@ Free Co... <a href="/learning-resources">Read more</a>
     <a href="/actividad21-2A/feed.xml"><i class="fa fa-rss-square" aria-hidden="true"></i></a>
   
 
-  <div class="footer-description"><a href="/">Lagrange | a minimalist Jekyll theme by Paul Le</a></div>
+  <div class="footer-description"><a href="/actividad21-2A/">Lagrange | a minimalist Jekyll theme by Paul Le</a></div>
 </footer>
 
     </div>

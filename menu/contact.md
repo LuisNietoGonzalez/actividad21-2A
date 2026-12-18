@@ -1,7 +1,9 @@
 ---
 layout: page
-title: Contact
-permalink: /contact
+title: Contacto
+permalink: /contact/
 ---
 
-If you are having any problems, any questions or suggestions, feel free to [tweet at me](https://twitter.com/intent/tweet?text=%40paululele), or [file a GitHub issue](https://github.com/lenpaul/lagrange/issues/new)
+Puedes escribirme a [lnietog04@educantabria.es](mailto:{{lnietog04@educantabria.es}})
+o ver mis repositorios en 
+[GitHub](https://github.com/{{LuisNietoGonzalez}}).
