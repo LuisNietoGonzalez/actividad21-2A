@@ -1,3 +1,16 @@
+url: "https://luisnietogonzalez.github.io"
+baseurl: "/actividad21-2A"
+destination: docs
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - docs
+  - vendor
+
+include:
+  - .nojekyll
 # Site Build Settings
 
 # Jekyll-paginate-v2 configuration
